@@ -1,0 +1,1 @@
+{"start_epoch": 1.795895171963854e9, "host": "krakenngpu07.cluster", "slurm_job_id": "2102676", "partition": "gpua30", "submit_time": "", "cuda_visible": "1", "julia": "1.11.9"}
