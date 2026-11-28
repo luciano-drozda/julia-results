@@ -1,0 +1,1 @@
+{"input": {"_script": "println(\"{\\\"probe\\\":\\\"v100\\\",\\\"host\\\":\\\"\" * gethostname() * \"\\\"}\")", "_topology": "gpu_v100"}}
