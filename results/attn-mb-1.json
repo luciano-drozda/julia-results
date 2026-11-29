@@ -1,0 +1,1 @@
+[{"error":"DimensionMismatch: new dimensions (1536, 512, 1) must be consistent with array size (785920,)","d":512},{"error":"DimensionMismatch: new dimensions (3072, 1024, 1) must be consistent with array size (3144704,)","d":1024},{"error":"DimensionMismatch: new dimensions (6144, 1024, 1) must be consistent with array size (6289408,)","d":2048}]
