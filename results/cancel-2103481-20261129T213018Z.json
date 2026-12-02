@@ -1,1 +1,0 @@
-{"state_before":{"exit":0,"stderr":"","stdout":"2103481 PENDING (Resources)\n"},"state_after":{"exit":0,"stderr":"","stdout":""},"sacct":{"exit":0,"stderr":"","stdout":"2103481      CANCELLED+      0:0 \n"},"hostname":"krakenngpu04.cluster","jobid":"2103481","scancel":{"exit":0,"stderr":"","stdout":""}}
