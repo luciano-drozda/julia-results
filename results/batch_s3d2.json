@@ -1,0 +1,1 @@
+{"finished": true, "seconds": 3.2, "log": "", "stdout_lines": 1, "child_json": "{\"files_copied\": true, \"jobs\": {\"only_t14_flow_step3d_b\": \"2110162\"}, \"run_dir\": \"/scratch/coop/drozda/batch_run\"}"}
