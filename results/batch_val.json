@@ -1,0 +1,1 @@
+{"finished": true, "seconds": 3.2, "log": "", "stdout_lines": 1, "child_json": "{\"files_copied\": true, \"jobs\": {\"only_parity_2d+parity_3d+flux_identity\": \"2110148\", \"profile_flow2\": \"2110149\"}, \"run_dir\": \"/scratch/coop/drozda/batch_run\"}"}
