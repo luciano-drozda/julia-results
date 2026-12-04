@@ -1,0 +1,1 @@
+{"finished": true, "seconds": 5.2, "log": "", "stdout_lines": 1, "child_json": "{\"squeue\": \"JOBID NAME STATE TIME | 2111574 only_conv_pstab0 COMPLETING 1:43:47 | 2111600 julia-single-gpu RUNNING 0:07\"}"}
