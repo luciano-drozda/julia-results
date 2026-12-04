@@ -1,0 +1,1 @@
+{"finished": true, "seconds": 3.2, "log": "", "stdout_lines": 1, "child_json": "{\"files_copied\": true, \"jobs\": {\"only_cl_steady\": \"2111105\", \"only_cl_steady_coarse\": \"2111107\", \"only_cl_steady_fine\": \"2111106\", \"only_cl_steady_stab\": \"2111108\"}, \"run_dir\": \"/scratch/coop/drozda/batch_run\"}"}
