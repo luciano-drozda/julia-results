@@ -1,0 +1,1 @@
+{"input":{"_script":"# CUDA.@profile io = buf begin end\nprintln(\"{\\\"ok\\\":2}\")","_topology":"gpu_v100"}}
