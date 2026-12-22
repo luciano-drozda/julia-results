@@ -1,1 +1,0 @@
-{"squeue_before":"JOBID STATE PARTITION NODELIST TIME\n","sacct":"JobID             State    Elapsed        NodeList \n------------ ---------- ---------- --------------- \n2137952         TIMEOUT   02:00:05 krakenngpu[01-+ \n","squeue_after":"JOBID STATE PARTITION NODELIST TIME\n","scancel":""}
