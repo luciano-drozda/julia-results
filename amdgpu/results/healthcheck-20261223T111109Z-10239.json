@@ -1,0 +1,1 @@
+{"kernel":[11.0,22.0,33.0,44.0],"node":{"amdgpu_jl":"2.13.1","arch":"gfx90a:sramecc+:xnack-","device":"AMD Instinct MI210","functional":true,"hip_runtime":"7.17.26434","hostname":"calypso-mi210.calypso.cerfacs.fr","julia":"1.11.9"}}
