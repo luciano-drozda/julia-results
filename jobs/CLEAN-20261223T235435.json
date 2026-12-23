@@ -1,0 +1,1 @@
+{"input": {"_script": "\nusing JSON3\nr = Dict{String,Any}()\nfor n in (\"stade_env_trial\", \"stade_env_apply\")\n    d = joinpath(ENV[\"WORK\"], n)\n    r[n * \"_existed\"] = isdir(d)\n    rm(d; recursive = true, force = true)\n    r[n * \"_exists_now\"] = ispath(d)\nend\nprintln(JSON3.write(r))\n", "_topology": "cpu_parallel_rome"}}
