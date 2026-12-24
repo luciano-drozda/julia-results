@@ -1,0 +1,1 @@
+{"new":{"exit":0,"lines":["RW sum=10.0 HDF5=0.17.5 lib=/scratch/coop/drozda/software/hdf5-parallel/lib/libhdf5.so"]},"old":{"exit":0,"lines":["RW sum=10.0 HDF5=0.17.5 lib=/scratch/coop/drozda/software/hdf5-parallel/lib/libhdf5.so","           ✗ HDF5_jll"]}}
