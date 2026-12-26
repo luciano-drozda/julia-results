@@ -1,0 +1,1 @@
+{"squeue":"JOBID USER STATE TIME TIME_LIMIT NODELIST START_TIME REASON\n","sacct":"JobID             State    Elapsed               Start        NodeList ExitCode \n------------ ---------- ---------- ------------------- --------------- -------- \n2142852       COMPLETED   01:03:15 2026-12-26T20:17:30      krakengpu1      0:0 \n"}
