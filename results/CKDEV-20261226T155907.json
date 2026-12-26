@@ -1,0 +1,1 @@
+{"julia":"1.11.9","cuda_jl":"6.5.1","gpu":"Tesla V100-PCIE-16GB","jacc_array":"CuArray{Float64, 1, CUDACore.DeviceMemory}","stade_version":"0.11.4","shapes":33,"run_s":2248,"adjoint_ok":264,"adjoint_checks":264,"adjoint_worst_err_passing":"2.8e-14","hvp_ok":264,"hvp_checks":264,"hvp_worst_err_passing":"3.36e-14","modes_run":66,"flagged":[],"n_flagged":0}
