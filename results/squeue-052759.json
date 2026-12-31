@@ -1,0 +1,1 @@
+{"squeue":"JOBID PARTITION NAME STATE TIME TIME_LIMIT NODELIST(REASON)\n2146801 gpu julia-single-gpu-v100 RUNNING 27:32 2:00:00 krakengpu1\n2146802 rome julia-cpu-parallel-rome RUNNING 0:03 4:00:00 krakenepyc1\n2146800 rome julia-cpu-parallel-rome RUNNING 28:09 4:00:00 krakenepyc1\n"}
