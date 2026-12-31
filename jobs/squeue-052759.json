@@ -1,0 +1,1 @@
+{"input": {"_script": "\nq = try read(`squeue -p gpu,rome -o \"%i %P %j %T %M %l %R\"`, String) catch e; string(e) end\nesc(s) = \"\\\"\" * replace(s, \"\\\\\" => \"\\\\\\\\\", \"\\\"\" => \"\\\\\\\"\", \"\\n\" => \"\\\\n\", \"\\t\" => \" \") * \"\\\"\"\nprintln(\"{\\\"squeue\\\":\", esc(q), \"}\")\n", "_topology": "cpu_parallel_rome"}}
